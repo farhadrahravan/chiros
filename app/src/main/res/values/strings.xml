@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">اعداد کایرو</string>
+    <string name="nav_calculator">محاسبه‌گر</string>
+    <string name="nav_book">کتاب اعداد</string>
+    <string name="nav_harmony">هماهنگی</string>
+    <string name="hero_subtitle">عددشناسی کلدانی و مسیر زندگی</string>
+    <string name="hero_title">کتاب اعداد کایرو</string>
+    <string name="birth_date_label">تاریخ تولد (میلادی)</string>
+    <string name="full_name_label">نام کامل یا نام مشهور (به حروف انگلیسی)</string>
+    <string name="full_name_hint">مثال: Ada Lovelace</string>
+    <string name="calculate_cta">نمایش تحلیل</string>
+    <string name="reset_cta">پاک کردن</string>
+    <string name="pick_date_cta">انتخاب تاریخ</string>
+    <string name="psychic_title">عدد تولد (نفس)</string>
+    <string name="psychic_subtitle">ارتعاش روز تولد</string>
+    <string name="life_path_title">عدد سرنوشت (فادیک)</string>
+    <string name="life_path_subtitle">مسیر کلی زندگی</string>
+    <string name="name_number_title">عدد نام (کلدانی)</string>
+    <string name="name_number_subtitle">مجموع ارتعاش حروف</string>
+    <string name="book_title">کتاب اعداد کایرو</string>
+    <string name="book_subtitle">مرجع کامل اعداد ساده، مرکب و جدول کلدانی</string>
+    <string name="harmony_title">هماهنگی سیاره‌ای</string>
+    <string name="harmony_subtitle">سنجش پیوند دو نمودار</string>
+    <string name="back_description">بازگشت</string>
+    <string name="theme_toggle_description">تغییر پوسته روشن یا تاریک</string>
+</resources>

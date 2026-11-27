@@ -1,0 +1,6 @@
+{
+  "name": "اعداد کایرو",
+  "description": "نرم‌افزار محاسبه و تفسیر عددشناسی کلدانی بر اساس کتاب اعداد کایرو (Cheiro's Book of Numbers) با الگوریتم‌های اصیل انگلیسی و توضیحات کامل فارسی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
